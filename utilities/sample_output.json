@@ -1,0 +1,59 @@
+{
+    "saved": 96,
+    "rejected": 4,
+    "skipped_duplicates": 0,
+    "errors": [
+        {
+            "row": 67,
+            "data": {
+                "name": "User67",
+                "email": "user67-example.com",
+                "age": "68"
+            },
+            "errors": {
+                "email": [
+                    "Enter a valid email address."
+                ]
+            }
+        },
+        {
+            "row": 70,
+            "data": {
+                "name": "User70",
+                "email": "user70example.com",
+                "age": "71"
+            },
+            "errors": {
+                "email": [
+                    "Enter a valid email address."
+                ]
+            }
+        },
+        {
+            "row": 98,
+            "data": {
+                "name": "User98",
+                "email": "user98@example.com",
+                "age": "139"
+            },
+            "errors": {
+                "age": [
+                    "Ensure this value is less than or equal to 120."
+                ]
+            }
+        },
+        {
+            "row": 99,
+            "data": {
+                "name": "User99",
+                "email": "user99@example.com",
+                "age": "0"
+            },
+            "errors": {
+                "age": [
+                    "Age must be a positive integer and less than 120."
+                ]
+            }
+        }
+    ]
+}
