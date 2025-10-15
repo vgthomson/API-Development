@@ -90,11 +90,12 @@ POST http://127.0.0.1:8000/upload-csv/
 * Upload CSV file from utilities folder, modify if required.
 
 ### Example cURL for Testing/ You can use Postman.
-
+* Open a terminal in the same project folder, `cd utilities`
 ```
 curl -X POST http://127.0.0.1:8000/upload-csv/ \
--F "file=@utilities/sample_input.csv"
+-F "file=@sample_input.csv"
 ```
+* Check the output JSON file.
 
 ### Files in Utilities Folder
 
